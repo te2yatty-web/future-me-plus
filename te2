@@ -1,0 +1,7 @@
+cd /home/ubuntu/future-me-plus
+git init
+git add .
+git commit -m "Initial commit: FutureMe+ Web version"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/future-me-plus.git
+git push -u origin main
